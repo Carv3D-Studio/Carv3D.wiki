@@ -6,7 +6,7 @@ Eine eingeschränkte Version von Carv3D läuft direkt in deinem Webbrowser. Sie 
 
 ## Was sie ist
 
-Die Live-Demo ist eine **eingeschränkte Vorschau**. Sie ist kostenlos zum Ausprobieren, auch für geschäftliche Bewertungszwecke. Es entstehen weder ein Abonnement noch eine Zahlungspflicht noch eine Beta-Einladung. Dein Browser lädt den übersetzten Programmcode und die benötigten Bibliotheken herunter. Geometrie wird in deinem Browser berechnet; einen Modell-Upload gibt es nicht.
+Die Live-Demo ist eine **eingeschränkte Vorschau**. Du kannst sie kostenlos ausprobieren. Es entsteht keine Beta-Einladung. Dein Browser lädt den übersetzten Programmcode und die benötigten Bibliotheken herunter. Geometrie wird in deinem Browser berechnet; einen Modell-Upload gibt es nicht.
 
 ## Was du tun kannst
 

@@ -26,7 +26,7 @@ Diese Sicherung liegt nur in diesem Browser. Sie ersetzt **nicht**, das Projekt 
 | --- | --- |
 | **3MF** | Bevorzugt für aktuelle Slicer: Millimeter, Z oben, mit Farben und Körpernamen. Mehrfarbige Dateien tragen eine Farbe je Körper und je gefärbter Fläche. |
 | **STL** | Das am weitesten verstandene Netzformat (binär, Z oben). |
-| **STEP** | Exakte Volumengeometrie für andere CAD-Programme. Netzkörper lassen sich nicht als STEP exportieren. |
+| **STEP** | Exakte Volumengeometrie für andere 3D-Programme. Netzkörper lassen sich nicht als STEP exportieren. |
 
 Farben in 3MF: Für Slicer derselben Familie (Bambu Studio, OrcaSlicer, Anycubic Slicer Next) schreibt die Datei zusätzlich die Filamentnummer je Objekt. Bestätigt wurde das Ergebnis am Bildschirm nur in Anycubic Slicer Next. Prüfe die Farben in deinem Slicer, bevor du mehrfarbig druckst. Einzelheiten: [Farben und Materialien](https://github.com/Carv3D-Studio/Carv3D/blob/main/docs/USER_MANUAL.de.md#8-farben-und-materialien).
 
@@ -46,7 +46,7 @@ Netze müssen geschlossen sein. Ein offenes oder fehlerhaftes Netz wird mit Hinw
 
 ## Nach der Beta-Zeit
 
-Das Bearbeiten in der Beta ist befristet: **30 Tage ab dem ersten Start** (auf Anfrage verlängerbar), für persönlich eingeladene Frühtester bis einschließlich **31. März 2027**. Danach öffnet und speichert dein Build weiterhin Projekte und exportiert STEP, STL und 3MF. Die Bearbeitung wird nach einer Verlängerung, mit einer aktuellen Beta oder mit einer lizenzierten Version fortgesetzt.
+Das Bearbeiten in der Beta ist befristet: **30 Tage ab dem ersten Start** (auf Anfrage verlängerbar), für persönlich eingeladene Frühtester bis einschließlich **31. März 2027**. Danach öffnet und speichert dein Build weiterhin Projekte und exportiert STEP, STL und 3MF. Die Bearbeitung wird nach einer Verlängerung, mit einer aktuellen Beta oder mit einer späteren Beta fortgesetzt.
 
 ## Mehr
 

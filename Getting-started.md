@@ -1,6 +1,6 @@
 **English** · [Deutsch](Getting-started-%28Deutsch%29)
 
-Your first 15 minutes with Carv3D: set up your printer, make a body, change it, check it and take it to the slicer. You do not need CAD experience.
+Your first 15 minutes with Carv3D: set up your printer, make a body, change it, check it and take it to the slicer. You do not need any modelling experience.
 
 ## Before you start
 

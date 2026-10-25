@@ -26,7 +26,7 @@ This backup lives only in that browser. It does **not** replace saving the proje
 | --- | --- |
 | **3MF** | Preferred for current slicers: millimetres, Z up, with colours and body names. Multi-colour files carry one colour per body and per colored face. |
 | **STL** | The most widely understood mesh format (binary, Z up). |
-| **STEP** | Exact solid geometry for other CAD programs. Mesh bodies cannot be exported as STEP. |
+| **STEP** | Exact solid geometry for other 3D programs. Mesh bodies cannot be exported as STEP. |
 
 Colours in 3MF: for slicers of the same family (Bambu Studio, OrcaSlicer, Anycubic Slicer Next) the file also carries the filament number per object. The result was confirmed on screen in Anycubic Slicer Next only. Check the colours in your slicer before a multi-colour print. Details: [Colors and materials](https://github.com/Carv3D-Studio/Carv3D/blob/main/docs/USER_MANUAL.md#8-colors-and-materials).
 
@@ -46,7 +46,7 @@ Meshes must be closed. An open or faulty mesh is refused with a hint; repair it 
 
 ## After the beta period
 
-Editing in the beta is time limited: **30 days from your first start** (extendable on request), for personally invited early testers through **31 March 2027**. After that your build still opens and saves projects and exports STEP, STL and 3MF. Editing continues after an extension, with a current beta or with a licensed release.
+Editing in the beta is time limited: **30 days from your first start** (extendable on request), for personally invited early testers through **31 March 2027**. After that your build still opens and saves projects and exports STEP, STL and 3MF. Editing continues after an extension, with a current beta or with a later beta.
 
 ## More
 

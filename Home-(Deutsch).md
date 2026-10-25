@@ -6,7 +6,7 @@
 
 # Carv3D
 
-**Carv3D ist ein direkter CAD-Modellierer für Teile, die 3D-gedruckt werden.** Du klickst eine Fläche an, ziehst sie, tippst ein genaues Maß in Millimetern ein und machst weiter. Einen Konstruktionsbaum, den man pflegen muss, gibt es nicht. Echte Volumenkörper, Skizzen, Pfade, Mesh-Formen, echte Gewinde und Hardware-Taschen sowie Druckprüfungen sind in einer Arbeitsumgebung vereint.
+**Carv3D ist ein direkter Modellierer für Teile, die 3D-gedruckt werden.** Du klickst eine Fläche an, ziehst sie, tippst ein genaues Maß in Millimetern ein und machst weiter. Einen Konstruktionsbaum, den man pflegen muss, gibt es nicht. Echte Volumenkörper, Skizzen, Pfade, Mesh-Formen, echte Gewinde und Hardware-Taschen sowie Druckprüfungen sind in einer Arbeitsumgebung vereint.
 
 > [!IMPORTANT]
 > Carv3D ist eine **Closed-Source-Anwendung in privater früher Beta**. Die Beta ist **30 Tage ab dem ersten Start kostenlos**, und der Zugang wird in kleinen Wellen vergeben; es gibt **keinen öffentlichen Test-Download**. **[Für die private Beta bewerben](https://carv3d.de/Beta.html#beta)** kannst du dich auf der Website.
@@ -25,7 +25,7 @@ https://github.com/user-attachments/assets/90efad65-387d-4dd9-abd9-4e7d067f6782
 
 ## Wo anfangen
 
-Neu bei Carv3D oder bei CAD? Lies die Seiten in dieser Reihenfolge.
+Neu bei Carv3D oder beim 3D-Modellieren? Lies die Seiten in dieser Reihenfolge.
 
 | Seite | Was du bekommst |
 | --- | --- |

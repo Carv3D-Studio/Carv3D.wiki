@@ -6,7 +6,7 @@ A restricted version of Carv3D runs directly in your web browser. It is meant fo
 
 ## What it is
 
-The live demo is a **limited preview**. It is free for evaluation, including evaluation for business purposes. Opening it creates no subscription, no payment obligation and no beta invitation. Your browser downloads the compiled program and the libraries it needs. Geometry is calculated in your browser; the demo has no model upload.
+The live demo is a **limited preview**. You can try it for free. Opening it creates no beta invitation. Your browser downloads the compiled program and the libraries it needs. Geometry is calculated in your browser; the demo has no model upload.
 
 ## What you can do
 

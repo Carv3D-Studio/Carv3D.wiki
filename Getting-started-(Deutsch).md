@@ -1,6 +1,6 @@
 [English](Getting-started) · **Deutsch**
 
-Deine ersten 15 Minuten mit Carv3D: Drucker einstellen, einen Körper anlegen, ihn verändern, prüfen und zum Slicer bringen. CAD-Erfahrung brauchst du nicht.
+Deine ersten 15 Minuten mit Carv3D: Drucker einstellen, einen Körper anlegen, ihn verändern, prüfen und zum Slicer bringen. Vorkenntnisse im Modellieren brauchst du nicht.
 
 ## Bevor du anfängst
 
