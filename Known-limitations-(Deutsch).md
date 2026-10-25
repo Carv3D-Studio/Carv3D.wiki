@@ -5,7 +5,7 @@ Carv3D ist in einer **frühen Beta**. Der Schwerpunkt liegt auf direktem Modelli
 ## Allgemein
 
 - Bedienung und Dateiformat können sich während der 0.x-Phase noch ändern.
-- Dieser Beta-Build ist für die Bearbeitung bis einschließlich **31. März 2027** befristet. Öffnen, Speichern und Exportieren bleiben danach verfügbar.
+- Das Bearbeiten in dieser Beta ist befristet: **30 Tage ab dem ersten Start** (auf Anfrage verlängerbar), für persönlich eingeladene Frühtester bis einschließlich **31. März 2027**. Öffnen, Speichern und Exportieren bleiben danach verfügbar.
 - Datenverlust lässt sich nicht ausschließen. Speichere `.carv`-Dateien und halte eine zusätzliche Kopie als STEP oder 3MF bereit. Die automatische Sicherung liegt nur im Browser.
 - Sehr große oder geometrisch komplizierte Modelle können langsam sein oder fehlschlagen.
 - Tablet- und Touch-Bedienung sind nicht vollständig optimiert.

@@ -5,7 +5,7 @@ Carv3D is in **early beta**. The focus is direct modeling and parts for 3D print
 ## General
 
 - Operation and the project format may still change during the 0.x phase.
-- This beta build can be used for editing through **31 March 2027**. Opening, saving and export remain available afterwards.
+- Editing in this beta is time limited: **30 days from your first start** (extendable on request), for personally invited early testers through **31 March 2027**. Opening, saving and export remain available afterwards.
 - Data loss cannot be excluded. Save `.carv` files and keep an extra copy as STEP or 3MF. The automatic backup lives only in the browser.
 - Very large or geometrically complex models can be slow or fail.
 - Tablet and touch operation are not fully optimized.

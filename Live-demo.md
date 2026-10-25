@@ -25,7 +25,8 @@ The live demo is a **limited preview**. It is free for evaluation, including eva
 
 | | Live demo | Private beta |
 | --- | --- | --- |
-| Access | open link | invitation, [apply here](https://carv3d.de/Beta.html#beta) |
+| Access | open link | selected applicants, [apply here](https://carv3d.de/Beta.html#beta) |
+| Test period | 30 minutes of editing per session | 30 days from your first start, free |
 | Save and open projects | no | yes (`.carv`) |
 | Import and export | no | yes |
 | Slicer hand-over, MCP, extensions | no | yes |

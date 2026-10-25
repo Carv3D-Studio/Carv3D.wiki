@@ -46,7 +46,7 @@ Meshes must be closed. An open or faulty mesh is refused with a hint; repair it 
 
 ## After the beta period
 
-The current beta build allows editing through **31 March 2027**. After that date it still opens and saves projects and exports STEP, STL and 3MF. Editing needs a current beta or a licensed release.
+Editing in the beta is time limited: **30 days from your first start** (extendable on request), for personally invited early testers through **31 March 2027**. After that your build still opens and saves projects and exports STEP, STL and 3MF. Editing continues after an extension, with a current beta or with a licensed release.
 
 ## More
 

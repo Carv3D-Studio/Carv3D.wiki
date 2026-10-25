@@ -25,7 +25,8 @@ Die Live-Demo ist eine **eingeschränkte Vorschau**. Sie ist kostenlos zum Auspr
 
 | | Live-Demo | Private Beta |
 | --- | --- | --- |
-| Zugang | Link öffnen | Einladung, [hier bewerben](https://carv3d.de/Beta.html#beta) |
+| Zugang | Link öffnen | ausgewählte Bewerber, [hier bewerben](https://carv3d.de/Beta.html#beta) |
+| Testzeitraum | 30 Minuten Bearbeitung je Sitzung | 30 Tage ab dem ersten Start, kostenlos |
 | Projekte speichern und öffnen | nein | ja (`.carv`) |
 | Import und Export | nein | ja |
 | Slicer-Übergabe, MCP, Erweiterungen | nein | ja |

@@ -6,7 +6,7 @@ Your first 15 minutes with Carv3D: set up your printer, make a body, change it, 
 
 Carv3D is in a **private early beta**. Selected testers get a package with a start script; Carv3D then runs in your web browser. There is no installer yet and no public test download. You can [apply on the website](https://carv3d.de/Beta.html#beta), and you can try a restricted version right away: see [Live demo](Live-demo).
 
-Modeling works in the current beta build through **31 March 2027**. Opening, saving and exporting stay available afterwards.
+The beta is **free for 30 days from your first start**, with the full range of functions including saving and export. Personally invited early testers can model through **31 March 2027**. When your period ends, opening, saving and exporting stay available; the remaining days are shown in **Help → About Carv3D …**.
 
 ## The first 15 minutes
 

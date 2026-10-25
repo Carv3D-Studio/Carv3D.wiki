@@ -9,7 +9,7 @@
 **Carv3D is a direct CAD modeler for parts that will be 3D printed.** You click a face, pull it, type an exact value in millimetres and keep going. There is no feature tree to maintain. True solid bodies, sketches, paths, mesh sculpting, real threads and hardware pockets, and print checks live in one workspace.
 
 > [!IMPORTANT]
-> Carv3D is a **closed-source application in private early beta**. The beta is free and runs in small invitation waves; there is **no public test download**. **[Apply for the private beta](https://carv3d.de/Beta.html#beta)** on the website.
+> Carv3D is a **closed-source application in private early beta**. The beta is **free for 30 days from your first start**, and access is issued in small waves; there is **no public test download**. **[Apply for the private beta](https://carv3d.de/Beta.html#beta)** on the website.
 
 ## Watch the film
 

@@ -6,7 +6,7 @@ Deine ersten 15 Minuten mit Carv3D: Drucker einstellen, einen Körper anlegen, i
 
 Carv3D ist in einer **privaten frühen Beta**. Ausgewählte Tester bekommen ein Paket mit Startskript; Carv3D läuft dann in deinem Webbrowser. Es gibt noch keinen Installer und keinen öffentlichen Test-Download. Du kannst dich [auf der Website bewerben](https://carv3d.de/Beta.html#beta) und sofort eine eingeschränkte Version ausprobieren: siehe [Live-Demo](Live-demo-%28Deutsch%29).
 
-In der aktuellen Beta kannst du bis einschließlich **31. März 2027** modellieren. Öffnen, Speichern und Exportieren bleiben danach verfügbar.
+Die Beta ist **30 Tage ab dem ersten Start kostenlos**, mit vollem Funktionsumfang einschließlich Speichern und Export. Persönlich eingeladene Frühtester können bis einschließlich **31. März 2027** modellieren. Endet dein Zeitraum, bleiben Öffnen, Speichern und Exportieren verfügbar; die verbleibenden Tage zeigt **Hilfe → Über Carv3D …**.
 
 ## Die ersten 15 Minuten
 

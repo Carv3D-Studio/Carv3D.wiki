@@ -46,7 +46,7 @@ Netze müssen geschlossen sein. Ein offenes oder fehlerhaftes Netz wird mit Hinw
 
 ## Nach der Beta-Zeit
 
-Der aktuelle Beta-Build erlaubt das Bearbeiten bis einschließlich **31. März 2027**. Danach öffnet und speichert er weiterhin Projekte und exportiert STEP, STL und 3MF. Für die Bearbeitung ist eine aktuelle Beta oder eine lizenzierte Version erforderlich.
+Das Bearbeiten in der Beta ist befristet: **30 Tage ab dem ersten Start** (auf Anfrage verlängerbar), für persönlich eingeladene Frühtester bis einschließlich **31. März 2027**. Danach öffnet und speichert dein Build weiterhin Projekte und exportiert STEP, STL und 3MF. Die Bearbeitung wird nach einer Verlängerung, mit einer aktuellen Beta oder mit einer lizenzierten Version fortgesetzt.
 
 ## Mehr
 
